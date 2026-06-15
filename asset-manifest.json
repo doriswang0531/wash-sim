@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/wash-sim/static/css/main.d0ca80b6.css",
+    "main.js": "/wash-sim/static/js/main.95a5e27f.js",
+    "static/js/453.55720546.chunk.js": "/wash-sim/static/js/453.55720546.chunk.js",
+    "index.html": "/wash-sim/index.html",
+    "main.d0ca80b6.css.map": "/wash-sim/static/css/main.d0ca80b6.css.map",
+    "main.95a5e27f.js.map": "/wash-sim/static/js/main.95a5e27f.js.map",
+    "453.55720546.chunk.js.map": "/wash-sim/static/js/453.55720546.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d0ca80b6.css",
+    "static/js/main.95a5e27f.js"
+  ]
+}
