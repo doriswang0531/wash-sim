@@ -1,0 +1,8 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Calibri', Arial, sans-serif; background: #F5F7FA; color: #1A1A1A; }
+input[type=range] { height: 4px; cursor: pointer; }
+button { font-family: inherit; cursor: pointer; }
+table { border-collapse: collapse; }
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #F0F4F8; }
+::-webkit-scrollbar-thumb { background: #C8D8E8; border-radius: 3px; }
